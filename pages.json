@@ -1383,6 +1383,15 @@
 					}
 				},
 				// #endif
+				// #ifdef VUE3
+				{
+					"path" : "issue-35614/issue-35614",
+					"style" :
+					{
+						"navigationBarTitleText" : "issue-35614"
+					}
+				},
+				// #endif
 				{
 					"path" : "vuex-vue/vuex-vue",
 					"style" :
